@@ -1,0 +1,20 @@
+# Flutter
+.dart_tool/
+.flutter-plugins
+.flutter-plugins-dependencies
+.packages
+build/
+*.iml
+
+# Firebase
+google-services.json
+GoogleService-Info.plist
+
+# Android
+android/local.properties
+android/.gradle/
+android/key.properties
+
+# IDE
+.idea/
+*.log 
